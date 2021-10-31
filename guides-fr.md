@@ -118,27 +118,21 @@ Le nom du dossier dans lequel se trouvent les fichiers n'a pas d'importance, mê
 ![alt](guides4.png)
 ```json
 {
-"name": "Herald of Purity",
-"notes": "",
-"gem_info": [
-{
-    "name": "Herald of Purity"
-},
-{
-    "name": "Melee Physical Damage"
-},
-{
-    "name": "Minion Damage"
-},
-{
-    "name": "Added Fire Damage"
+  "name": "Herald of Purity",
+  "notes": "",
+  "gem_info": [
+  {"name": "Herald of Purity"},
+  {"name": "Melee Physical Damage"},
+  {"name": "Minion Damage"},
+  {"name": "Added Fire Damage"}
+  ],
+  "chasses": [
+    "green",
+    "blue"
+  ]
 }
-],
-"chasses": [
-"green",
-"blue"
-]
-},
 ```
+**gears.notes** seront affiché sur le coté de la pièce.
+**gears.chasses** tableau de couleurs (blue|green|red|white)
 
 La **liste des courses** se calculera toute seule.

@@ -47,11 +47,11 @@ The name of the folder in which the files are located does not matter, although 
       "zones": [
         {
           "name": "The Twilight Strand",
-          "picture": [
+          "image": [
             "none"
           ],
           "altimage": "Your nightmare lies ahead.",
-          "note": "Make sure the correct loot filter is activated. Follow the coast and kill Hillock. Enter Lioneye's Watch."
+          "note": "Vérifiez que le bon loot filter est activé. Suivez la côte et tuez Hillock. Entrez à Lioneye's Watch."
         },
         {...}
       ]
@@ -90,10 +90,10 @@ The name of the folder in which the files are located does not matter, although 
   "acts": [
     {
       "act": 1,
-      "notes": "Don't forget to do The Tidal Island to get the <b> Quicksilver Flask </b>. <br> Try to have ES bases with life on them, as well as some resistances. armor-ES shields are also a good option due to their implied elemental resistance. ",
+      "notes": "N'oubliez pas de faire The Tidal Island pour la avoir la <b>Quicksilver Flask</b>.<br>Essayez d'avoir des bases ES avec de la vie dessus, ainsi que quelques résistances. Les boucliers armor-ES sont également une bonne option en raison de leur résistance élémentaire implicite.",
       "gears": [
         {
-          "name": "Main spell",
+          "name": "Sort principal",
           "gem_info": [
             {
               "name": "Smite",
@@ -119,27 +119,22 @@ The name of the folder in which the files are located does not matter, although 
 
 ```json
 {
-"name": "Herald of Purity",
-"notes": "",
-"gem_info": [
-{
-    "name": "Herald of Purity"
-},
-{
-    "name": "Melee Physical Damage"
-},
-{
-    "name": "Minion Damage"
-},
-{
-    "name": "Added Fire Damage"
+    "name": "Herald of Purity",
+    "notes": "",
+    "gem_info": [
+    {"name": "Herald of Purity"},
+    {"name": "Melee Physical Damage"},
+    {"name": "Minion Damage"},
+    {"name": "Added Fire Damage"}
+    ],
+    "chasses": [
+        "green",
+        "blue"
+    ]
 }
-],
-"hunts": [
-"green",
-"blue"
-]
-},
 ```
+
+**gears.notes** will be displayed on the side of the coin.
+**gears.chasses** color chart (blue|green|red|white)
 
 The **shopping list** will calculate itself.
