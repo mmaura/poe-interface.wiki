@@ -24,14 +24,14 @@ Pour l'ensemble des guides et pour les Helpers:
 
 Lorsque vous clonez un guide, le nouveau guide contient toutes les informations du guide source.
 
-## structure du dossier
+## Structure du dossier
 ![alt](guides2.png)
 
 Les dossier acts contiennent les images pour la navigation dans chaque zone. Le fichier guide.json à la racine contient la configuration du guide.
 
 Le nom du dossier dans lequel se trouvent les fichiers n'a pas d'importance, même si la structure doit être dans le dossier **actsguides**
 
-## structure du fichier
+## Structure du fichier
 
 ```json
 {
@@ -71,7 +71,7 @@ Lorsque vous clonez un guide, le nouveau guide contient toutes les informations 
 ## Structure du dossier
 ![alt](guides3.png)
 
-Le fichier guide.json à la racine contient la configuration du guide. Chaque image correspond à la progression au fur et à mesure de chaque act. Le fichier est de la forme tree-#.(png|jpg) ou # est le numéro de l'act.
+Le fichier guide.json à la racine contient la configuration du guide. Chaque image correspond à la progression au fur et à mesure de chaque act. Le fichier est de la forme **tree-#.(png|jpg)** ou # est le numéro de l'act.
 La taille recommandée est de 564px x 410px.
 
 Le nom du dossier dans lequel se trouvent les fichiers n'a pas d'importance, même si la structure doit être dans le dossier **classguides**
