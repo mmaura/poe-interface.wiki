@@ -8,10 +8,3 @@ Just put your files in the helpers folder. Expected file format **#. ## - name.(
 
 ![alt](helpers1.png)
 
-# Francais
-## Les guides
-[Personnaliser les guides (fr)](guides-fr)
-## Les Helpers
-Mettez simplement vos fichiers dans le dossier des helpers (helpers). Format du fichier attendu **#.## - nom.(png|jpg)**.
-
-![alt](helpers1.png)
